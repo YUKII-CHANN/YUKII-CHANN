@@ -13,7 +13,7 @@
 
 ### ୨୧ ‧₊˚ ⋅ YUKIII · SHE/HER · :3 ⋅ ˚₊‧ ୨୧
 
-`₊˚⊹ ᰔ` Fandoms? dod, forsaken, dead plate, bfdi, mlp, Robloxia before dawn, DW, South Park, Haikyuu!! ddlc! probably more!`ᰔ ⊹˚₊`  
+`₊˚⊹ ᰔ` Fandoms? dod, forsaken, dead plate, bfdi, mlp, Robloxia before dawn, DW, South Park, Haikyuu!! ddlc, chiikawa, Sailor moon, probably more!`ᰔ ⊹˚₊`  
 
 `⋆｡‧˚ʚ♡ɞ˚‧｡⋆` very sweet person when knowing me. I love history so much I have a notebook lol`⋆｡‧˚ʚ♡ɞ˚‧｡⋆`
 
@@ -33,8 +33,8 @@
 ### ₊˚ʚ ᗢ₊˚✧ ﾟ. boundaries when interacting . ﾟ✧˚₊ᗢ ɞ˚₊
 
 ```diff
-+ yes! ✿ - C+H DEFINITELY! int im free, only when I don’t have dniuf! 
-- no. ✖ - kissing when unknown, breaking when I have dniuf.
++ yes! ✿ - C+H DEFINITELY! int im free, only when I don’t have dniuf, being silly!
+- no. ✖ - kissing when unknown, breaking when I have dniuf, sneezing when unknown, being weird
 ```
 
 <br>
