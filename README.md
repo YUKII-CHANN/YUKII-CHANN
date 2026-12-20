@@ -33,5 +33,18 @@
 
 <br>
 
-please be my friend! I would love to interact with u ིྀ♡
+<br>
+
+୨୧ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ ୨୧
+
+`₊˚⊹ ᰔ` **status:** chronically online maybe.. `ᰔ ⊹˚₊`
+
+⋆｡‧˚ʚ♡ɞ˚‧｡⋆
+
+<sub>୨୧ thanks for stopping by my page !! ⋆｡°✩</sub>
+
+
+
+</div>
+
 
