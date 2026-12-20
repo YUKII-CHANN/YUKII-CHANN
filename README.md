@@ -17,6 +17,17 @@
 
 `⋆｡‧˚ʚ♡ɞ˚‧｡⋆` very sweet person when knowing me. I love history so much I have a notebook lol`⋆｡‧˚ʚ♡ɞ˚‧｡⋆`
 
+
+<br>
+
+```text
+╭──────────────────.★..─╮
+  now playing ♫ ılılıll|̲̅̅●̲̅̅|̲̅̅=̲̅̅|̲̅̅●̲̅̅|llılılı
+  Coquette Habit - Sophie Woodhouse
+  ◄◄   ▌▌   ►►   1:24 / 2:08
+╰─..★.──────────────────╯
+```
+
 <br>
 
 ### ₊˚ʚ ᗢ₊˚✧ ﾟ. boundaries when interacting . ﾟ✧˚₊ᗢ ɞ˚₊
