@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://catbox.moe" width="100%" />
+![]"https://catbox.moe" 
 
 
 
