@@ -30,6 +30,8 @@
 
 ![](https://files.catbox.moe/tofij1.jpeg)
 
+<sub>₍ᐢ. ̫.ᐢ₎♡ this user is a bunny! ⋆｡°✩</sub>
+
 
 <br>
 
