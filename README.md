@@ -28,7 +28,7 @@
 
 <br>
 
-<img src="https://pinimg.com" width="85%" />
+![](https://files.catbox.moe/tofij1.jpeg)
 
 
 <br>
