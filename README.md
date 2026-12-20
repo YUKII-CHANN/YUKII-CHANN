@@ -6,7 +6,7 @@
 
 ### ꒰ᐢ. .ᐢ꒱₊˚⊹ ♡ "I swore I seen you before!!" ⋆˙✧
 
-<img src="cat.gif" width="85%" />
+![](https://files.catbox.moe/1539l0.jpeg)
 
 </div>
 
