@@ -32,11 +32,6 @@
 
 <sub>₍ᐢ. ̫.ᐢ₎♡ this user is a bunny! ⋆｡°✩</sub>
 
-
-<br>
-
-<br>
-
 ୨୧ ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈ ୨୧
 
 `₊˚⊹ ᰔ` **status:** chronically online maybe.. `ᰔ ⊹˚₊`
