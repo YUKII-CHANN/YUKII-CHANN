@@ -41,10 +41,10 @@
 
 ⋆｡‧˚ʚ♡ɞ˚‧｡⋆
 
-<sub>୨୧ thanks for stopping by my page !! ⋆｡°✩</sub>
+<sub>୨୧ thanks for stopping by my page !! you can follow me! I appreciate that <3 ⋆｡°✩</sub>
 
 
-
+![](https://files.catbox.moe/zap90v.jpeg)
 </div>
 
 
