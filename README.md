@@ -1,6 +1,6 @@
 <div align="center">
 
-![](https://catbox.moe) 
+![](https://catbox.moe/wxdkot.jpeg)
 
 
 
