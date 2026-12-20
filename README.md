@@ -1,12 +1,13 @@
 <div align="center">
 
-<img src="https://pinimg.com" width="100%" />
+<img src="top.jpg" width="100%" />
 
+### ꒰ᐢ. .ᐢ꒱₊˚⊹ ♡ "I swore I seen you before!!" ⋆˙✧
 
-### ꒰ᐢ. .ᐢ꒱₊˚⊹ ♡ "I swore I seen you before!!" ⋆˙⟡
+<img src="cat.gif" width="85%" />
 
-<img src="https://pinimg.com" width="85%" />
->
+</div>
+
 
 ### ୨୧ ‧₊˚ ⋅ YUKIII · SHE/HER · :3 ⋅ ˚₊‧ ୨୧
 
