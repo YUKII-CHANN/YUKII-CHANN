@@ -1,6 +1,7 @@
 <div align="center">
 
-<img src (https://files.catbox.moe/wxdkot.jpeg)" width="85%" />
+<img src="https://catbox.moe" width="100%" />
+
 
 
 ### ꒰ᐢ. .ᐢ꒱₊˚⊹ ♡ "I swore I seen you before!!" ⋆˙✧
