@@ -1,2 +1,5 @@
-<img src="./nekomimiyu-mii.gif" width="150" />
+<p align="center">
+  <img src="nekomimiyu-mii.gif" width="45" />
+</p>
+
 
