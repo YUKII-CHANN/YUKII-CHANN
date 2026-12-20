@@ -1,4 +1,4 @@
-## Hi there 👋
+(https://tenor.com/oEEEKNMG8yt.gif
 
 <!--
 **YUKII-CHANN/YUKII-CHANN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
