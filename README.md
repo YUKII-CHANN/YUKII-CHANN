@@ -33,8 +33,8 @@
 ### ₊˚ʚ ᗢ₊˚✧ ﾟ. boundaries when interacting . ﾟ✧˚₊ᗢ ɞ˚₊
 
 ```diff
-+ yes! ✿ - C+H DEFINITELY! int im free, only when I don’t have dniuf, being silly!
-- no. ✖ - kissing when unknown, breaking when I have dniuf, sneezing when unknown, being weird
++ yes! ✿ - C+H DEFINITELY! int im free, only when I don’t have dniuf, being energetic,  and being silly!
+- no. ✖ - kissing when unknown, interacting when I have dniuf, sneezing when unknown, being weird, flirting for some odd reason?
 ```
 
 <br>
